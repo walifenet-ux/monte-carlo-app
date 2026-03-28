@@ -1,0 +1,15 @@
+{
+  "name": "モンテカルロ Pro+",
+  "short_name": "モンテカルロ",
+  "start_url": "モンテカルロ.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluent/180/000000/gold-bars.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
